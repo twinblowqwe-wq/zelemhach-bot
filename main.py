@@ -24,7 +24,7 @@ from telegram.ext import (
 # НАСТРОЙКИ
 # ==========================================
 
-TOKEN = os.getenv(8998002727:AAFQAs7e_NOk4KTJdURz3nJQ0k0cgbxhfp0)
+TOKEN = os.getenv("BOT_TOKEN")
 DB_PATH = os.getenv("DB_PATH", "zelemhach.db")
 
 MIN_POST_INTERVAL = 3600       # 60 минут
